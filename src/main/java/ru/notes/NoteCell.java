@@ -5,14 +5,13 @@ import javafx.scene.control.Label;
 import javafx.scene.control.ListCell;
 import javafx.scene.layout.HBox;
 
-/** Строка списка с номером за день, постоянным ID и текстом. */
 class NoteCell extends ListCell<Note> {
     private final Label number = new Label();
     private final Label id = new Label();
     private final Label text = new Label();
     private final HBox row = new HBox(12, number, id, text);
 
-    /** Задаёт ширину столбцов и включает перенос длинных строк. */
+    /** Подгоняет ширину текста под окно. */
     NoteCell() {
         row.setAlignment(Pos.CENTER_LEFT);
         number.setMinWidth(38);
@@ -23,11 +22,7 @@ class NoteCell extends ListCell<Note> {
         text.setMinHeight(USE_PREF_SIZE);
     }
 
-    /**
-     * Обновляет строку при прокрутке или изменении набора заметок.
-     * @param note заметка текущей строки
-     * @param empty признак незанятой строки
-     */
+    /** При прокрутке заново вычисляет номер строки, сохраняя ID. */
     @Override
     protected void updateItem(Note note, boolean empty) {
         super.updateItem(note, empty);

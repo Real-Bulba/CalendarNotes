@@ -6,17 +6,12 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Хранит заметки одного пользователя в порядке добавления. */
 public class NoteStore {
     private final Path file;
     private List<Note> notes = new ArrayList<>();
     private long lastId;
 
-    /**
-     * Открывает существующий файл или создаёт пустой список в памяти.
-     * @param file путь к файлу
-     * @throws IOException если данные нельзя прочитать
-     */
+    /** Читает счётчик ID из первой строки файла, затем сами заметки. */
     public NoteStore(Path file) throws IOException {
         this.file = file.toAbsolutePath();
         if (Files.notExists(this.file)) {
@@ -32,7 +27,7 @@ public class NoteStore {
         }
     }
 
-    /** Проверяет границы и уникальность идентификаторов. */
+    /** Проверяет, что ID не повторяются и не превышают счётчик. */
     private void checkIds() {
         long count = notes.stream().map(Note::id).distinct().count();
         if (lastId < 0 || count != notes.size()
@@ -41,22 +36,12 @@ public class NoteStore {
         }
     }
 
-    /**
-     * Выбирает записи одного дня в исходном порядке.
-     * @param date дата отбора
-     * @return список заметок выбранного дня
-     */
+    /** Сохраняет порядок добавления заметок за день. */
     public List<Note> forDay(LocalDate date) {
         return notes.stream().filter(n -> n.date().equals(date)).toList();
     }
 
-    /**
-     * Назначает следующий ID и сохраняет запись.
-     * @param date день в календаре
-     * @param text текст из поля ввода
-     * @return добавленная заметка
-     * @throws IOException при ошибке записи
-     */
+    /** Выдаёт новый ID только при успешном сохранении. */
     public Note add(LocalDate date, String text) throws IOException {
         Note note = new Note(lastId + 1, date, text);
         List<Note> copy = new ArrayList<>(notes);
@@ -65,12 +50,7 @@ public class NoteStore {
         return note;
     }
 
-    /**
-     * Удаляет одну запись с проверкой даты и идентификатора.
-     * @param date открытый день
-     * @param id идентификатор заметки
-     * @throws IOException при ошибке записи
-     */
+    /** Удаляет запись, если совпали и дата, и ID. */
     public void delete(LocalDate date, long id) throws IOException {
         List<Note> rest = notes.stream()
                 .filter(n -> !n.date().equals(date) || n.id() != id).toList();
@@ -80,11 +60,7 @@ public class NoteStore {
         save(rest, lastId);
     }
 
-    /**
-     * Удаляет записи только за выбранное число.
-     * @param date день для очистки
-     * @throws IOException при ошибке записи
-     */
+    /** Очищает день без сброса счётчика ID. */
     public void clearDay(LocalDate date) throws IOException {
         List<Note> rest = notes.stream()
                 .filter(n -> !n.date().equals(date)).toList();
@@ -93,12 +69,7 @@ public class NoteStore {
         }
     }
 
-    /**
-     * Меняет список в памяти лишь после успешной замены файла.
-     * @param next новое содержимое списка
-     * @param counter последний выданный ID
-     * @throws IOException при отказе файловой системы
-     */
+    /** Сначала заменяет файл и только потом обновляет список в памяти. */
     private void save(List<Note> next, long counter) throws IOException {
         Files.createDirectories(file.getParent());
         Path temp = Files.createTempFile(file.getParent(), "notes-", ".tmp");

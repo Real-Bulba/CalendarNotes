@@ -35,8 +35,6 @@ test {
 }
 
 javadoc {
-    source = sourceSets.main.allJava + sourceSets.test.allJava
-    classpath = sourceSets.test.compileClasspath
     options.encoding = 'UTF-8'
     options.charSet = 'UTF-8'
     options.memberLevel = JavadocMemberLevel.PRIVATE

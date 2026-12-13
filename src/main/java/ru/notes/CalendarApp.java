@@ -14,7 +14,6 @@ import javafx.stage.Stage;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-/** Главное окно календаря и обработчики действий пользователя. */
 public class CalendarApp extends Application {
     private static final Logger LOG = LogManager.getLogger(CalendarApp.class);
     private final HolidayService service = new HolidayService();
@@ -26,13 +25,9 @@ public class CalendarApp extends Application {
     private final TextField input = new TextField();
     private NoteStore store;
 
-    /** Создаёт элементы окна в потоке JavaFX. */
     public CalendarApp() {}
 
-    /**
-     * Открывает хранилище и показывает записи на сегодня.
-     * @param stage главное окно приложения
-     */
+    /** Открывает календарь на сегодняшней дате. */
     @Override
     public void start(Stage stage) {
         VBox root = new VBox(14, header(), status, editor(), table(), actions(), message);
@@ -47,10 +42,7 @@ public class CalendarApp extends Application {
         openStore(root);
     }
 
-    /**
-     * При повреждении файла запрещает запись поверх старых данных.
-     * @param root контейнер элементов окна
-     */
+    /** При ошибке чтения блокирует запись поверх повреждённого файла. */
     private void openStore(VBox root) {
         Path file = Path.of(System.getProperty("user.home"), "CalendarNotes", "notes.tsv");
         try {
@@ -66,10 +58,7 @@ public class CalendarApp extends Application {
         }
     }
 
-    /**
-     * Связывает кнопки перехода с календарём.
-     * @return строка с датой и навигацией
-     */
+    /** Переключает дату стрелками или через календарь. */
     private HBox header() {
         title.getStyleClass().add("title");
         title.setMaxWidth(Double.MAX_VALUE);
@@ -88,10 +77,7 @@ public class CalendarApp extends Application {
         return row;
     }
 
-    /**
-     * Настраивает добавление кнопкой и клавишей Enter.
-     * @return поле текста и кнопка добавления
-     */
+    /** Добавляет запись по нажатию Enter или кнопки. */
     private HBox editor() {
         status.getStyleClass().add("status");
         status.setMaxWidth(Double.MAX_VALUE);
@@ -104,10 +90,7 @@ public class CalendarApp extends Application {
         return new HBox(10, input, add);
     }
 
-    /**
-     * Задаёт заголовки и способ оформления строки списка.
-     * @return список заметок с заголовками
-     */
+    /** Выводит номер за день и постоянный ID отдельно. */
     private VBox table() {
         Label number = new Label("№");
         Label id = new Label("ID");
@@ -128,10 +111,7 @@ public class CalendarApp extends Application {
         return box;
     }
 
-    /**
-     * Разделяет удаление записи и очистку дня.
-     * @return панель операций
-     */
+    /** Разделяет удаление одной строки и очистку дня. */
     private HBox actions() {
         Button delete = new Button("Удалить выбранную");
         Button clear = new Button("Очистить день");
@@ -143,7 +123,7 @@ public class CalendarApp extends Application {
         return new HBox(delete, space, clear);
     }
 
-    /** Показывает записи сразу, затем обновляет сведения о дне. */
+    /** Игнорирует ответ сервиса, если пользователь уже сменил дату. */
     private void showDay() {
         LocalDate date = picker.getValue();
         if (date == null || date.getYear() < 1 || date.getYear() > 9999) {
@@ -160,7 +140,7 @@ public class CalendarApp extends Application {
         }));
     }
 
-    /** Сбрасывает выбор и заново нумерует список текущего дня. */
+    /** После удаления пересчитывает номера строк. */
     private void refresh() {
         list.getSelectionModel().clearSelection();
         list.getItems().setAll(store.forDay(picker.getValue()));
@@ -168,7 +148,7 @@ public class CalendarApp extends Application {
         feedback("Заметок за день — " + list.getItems().size(), false);
     }
 
-    /** Сохраняет текст. При отказе записи оставляет ввод для исправления. */
+    /** Очищает поле только после сохранения. */
     private void addNote() {
         try {
             Note note = store.add(picker.getValue(), input.getText());
@@ -184,10 +164,7 @@ public class CalendarApp extends Application {
         }
     }
 
-    /**
-     * Проверяет выбор и выполняет подтверждённое удаление.
-     * @param all true для очистки всего дня
-     */
+    /** При all=true запрашивает очистку всего дня. */
     private void remove(boolean all) {
         LocalDate date = picker.getValue();
         Note note = list.getSelectionModel().getSelectedItem();
@@ -200,11 +177,7 @@ public class CalendarApp extends Application {
         }
     }
 
-    /**
-     * Запрашивает согласие пользователя перед изменением файла.
-     * @param target описание удаляемых данных
-     * @return true при явном подтверждении
-     */
+    /** Закрытие диалога без ответа равносильно отмене. */
     private boolean confirm(String target) {
         String day = picker.getValue().format(DateTimeFormatter.ofPattern("dd.MM.yyyy"));
         Alert dialog = new Alert(Alert.AlertType.CONFIRMATION);
@@ -218,11 +191,7 @@ public class CalendarApp extends Application {
         return dialog.showAndWait().orElse(no) == yes;
     }
 
-    /**
-     * Передаёт выбранную операцию хранилищу и обновляет список.
-     * @param date открытый день
-     * @param note запись для удаления или null для очистки
-     */
+    /** При note == null удаляет все записи за выбранную дату. */
     private void applyRemoval(LocalDate date, Note note) {
         try {
             if (note == null) {
@@ -240,20 +209,13 @@ public class CalendarApp extends Application {
         }
     }
 
-    /**
-     * Регистрирует ошибку записи без вывода текста заметки.
-     * @param error ошибка файловой системы
-     */
+    /** Сообщает об ошибке записи и сохраняет её в журнале. */
     private void writeError(Exception error) {
         LOG.error("Запись не выполнена", error);
         feedback("Не удалось сохранить изменения. Проверьте доступ к файлу.", true);
     }
 
-    /**
-     * Выводит результат операции под списком.
-     * @param text сообщение
-     * @param error признак ошибки ввода или записи
-     */
+    /** Выделяет ошибки под списком красным цветом. */
     private void feedback(String text, boolean error) {
         message.setText(text);
         message.getStyleClass().setAll("label", error ? "error" : "counter");

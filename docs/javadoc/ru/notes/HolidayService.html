@@ -76,7 +76,6 @@ loadScripts(document, 'script');</script>
 <hr>
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">HolidayService</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">Получает вид дня по производственному календарю РФ.</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -108,7 +107,7 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">HolidayService</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Ограничивает время установки соединения с сервисом.</div>
+<div class="block">Ограничивает время подключения к isDayOff.</div>
 </div>
 </div>
 </section>
@@ -128,28 +127,28 @@ loadScripts(document, 'script');</script>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#describe(java.time.LocalDate,java.lang.String)" class="member-name-link">describe</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;code)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Расшифровывает код из документации isDayOff.</div>
+<div class="block">Различает праздник, выходной, обычный и сокращённый рабочий день.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>(package private) static <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#holidayName(java.time.LocalDate)" class="member-name-link">holidayName</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Находит название по перечню из статьи 112 ТК РФ.</div>
+<div class="block">Находит название праздника по месяцу и числу.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>(package private) static <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#offline(java.time.LocalDate)" class="member-name-link">offline</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">При недоступности API не делает предположений о переносах.</div>
+<div class="block">Без сети учитывает только праздники с фиксированной датой.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#readReply(java.time.LocalDate,java.net.http.HttpResponse)" class="member-name-link">readReply</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.net.http/java/net/http/HttpResponse.html" title="class or interface in java.net.http" class="external-link">HttpResponse</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;&nbsp;reply)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Отделяет успешный ответ от ошибки протокола HTTP.</div>
+<div class="block">Проверяет ответ HTTP до разбора кода дня.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/CompletableFuture.html" title="class or interface in java.util.concurrent" class="external-link">CompletableFuture</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#request(java.time.LocalDate)" class="member-name-link">request</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Запрашивает код дня без блокировки графического интерфейса.</div>
+<div class="block">Запрашивает статус дня без задержки интерфейса.</div>
 </div>
 </div>
 </div>
@@ -192,7 +191,7 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="&lt;init&gt;()">
 <h3>HolidayService</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">HolidayService</span>()</div>
-<div class="block">Ограничивает время установки соединения с сервисом.</div>
+<div class="block">Ограничивает время подключения к isDayOff.</div>
 </section>
 </li>
 </ul>
@@ -207,13 +206,7 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="request(java.time.LocalDate)">
 <h3>request</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/CompletableFuture.html" title="class or interface in java.util.concurrent" class="external-link">CompletableFuture</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name">request</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date)</span></div>
-<div class="block">Запрашивает код дня без блокировки графического интерфейса.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>date</code> - выбранный день</dd>
-<dt>Returns:</dt>
-<dd>будущая строка состояния</dd>
-</dl>
+<div class="block">Запрашивает статус дня без задержки интерфейса.</div>
 </section>
 </li>
 <li>
@@ -221,14 +214,7 @@ loadScripts(document, 'script');</script>
 <h3>readReply</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">readReply</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.net.http/java/net/http/HttpResponse.html" title="class or interface in java.net.http" class="external-link">HttpResponse</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;&nbsp;reply)</span></div>
-<div class="block">Отделяет успешный ответ от ошибки протокола HTTP.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>date</code> - запрошенная дата</dd>
-<dd><code>reply</code> - ответ сервиса</dd>
-<dt>Returns:</dt>
-<dd>описание дня</dd>
-</dl>
+<div class="block">Проверяет ответ HTTP до разбора кода дня.</div>
 </section>
 </li>
 <li>
@@ -236,40 +222,21 @@ loadScripts(document, 'script');</script>
 <h3>describe</h3>
 <div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">describe</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;code)</span></div>
-<div class="block">Расшифровывает код из документации isDayOff.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>date</code> - день календаря</dd>
-<dd><code>code</code> - код дня</dd>
-<dt>Returns:</dt>
-<dd>сообщение для верхней части окна</dd>
-</dl>
+<div class="block">Различает праздник, выходной, обычный и сокращённый рабочий день.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="offline(java.time.LocalDate)">
 <h3>offline</h3>
 <div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">offline</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date)</span></div>
-<div class="block">При недоступности API не делает предположений о переносах.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>date</code> - выбранная дата</dd>
-<dt>Returns:</dt>
-<dd>название известного праздника или предупреждение</dd>
-</dl>
+<div class="block">Без сети учитывает только праздники с фиксированной датой.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="holidayName(java.time.LocalDate)">
 <h3>holidayName</h3>
 <div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">holidayName</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date)</span></div>
-<div class="block">Находит название по перечню из статьи 112 ТК РФ.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>date</code> - календарная дата</dd>
-<dt>Returns:</dt>
-<dd>название праздника или пустая строка</dd>
-</dl>
+<div class="block">Находит название праздника по месяцу и числу.</div>
 </section>
 </li>
 </ul>

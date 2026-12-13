@@ -78,7 +78,6 @@ loadScripts(document, 'script');</script>
 <hr>
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">CalendarApp</span>
 <span class="extends-implements">extends javafx.application.Application</span></div>
-<div class="block">Главное окно календаря и обработчики действий пользователя.</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -142,9 +141,7 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">CalendarApp</a>()</code></div>
-<div class="col-last even-row-color">
-<div class="block">Создаёт элементы окна в потоке JavaFX.</div>
-</div>
+<div class="col-last even-row-color">&nbsp;</div>
 </div>
 </section>
 </li>
@@ -162,74 +159,74 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private javafx.scene.layout.HBox</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#actions()" class="member-name-link">actions</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Разделяет удаление записи и очистку дня.</div>
+<div class="block">Разделяет удаление одной строки и очистку дня.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addNote()" class="member-name-link">addNote</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Сохраняет текст.</div>
+<div class="block">Очищает поле только после сохранения.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#applyRemoval(java.time.LocalDate,ru.notes.Note)" class="member-name-link">applyRemoval</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="Note.html" title="class in ru.notes">Note</a>&nbsp;note)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Передаёт выбранную операцию хранилищу и обновляет список.</div>
+<div class="block">При note == null удаляет все записи за выбранную дату.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#confirm(java.lang.String)" class="member-name-link">confirm</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;target)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Запрашивает согласие пользователя перед изменением файла.</div>
+<div class="block">Закрытие диалога без ответа равносильно отмене.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private javafx.scene.layout.HBox</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#editor()" class="member-name-link">editor</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Настраивает добавление кнопкой и клавишей Enter.</div>
+<div class="block">Добавляет запись по нажатию Enter или кнопки.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#feedback(java.lang.String,boolean)" class="member-name-link">feedback</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text,
  boolean&nbsp;error)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Выводит результат операции под списком.</div>
+<div class="block">Выделяет ошибки под списком красным цветом.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private javafx.scene.layout.HBox</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#header()" class="member-name-link">header</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Связывает кнопки перехода с календарём.</div>
+<div class="block">Переключает дату стрелками или через календарь.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#openStore(javafx.scene.layout.VBox)" class="member-name-link">openStore</a><wbr>(javafx.scene.layout.VBox&nbsp;root)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">При повреждении файла запрещает запись поверх старых данных.</div>
+<div class="block">При ошибке чтения блокирует запись поверх повреждённого файла.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#refresh()" class="member-name-link">refresh</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Сбрасывает выбор и заново нумерует список текущего дня.</div>
+<div class="block">После удаления пересчитывает номера строк.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#remove(boolean)" class="member-name-link">remove</a><wbr>(boolean&nbsp;all)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Проверяет выбор и выполняет подтверждённое удаление.</div>
+<div class="block">При all=true запрашивает очистку всего дня.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#showDay()" class="member-name-link">showDay</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Показывает записи сразу, затем обновляет сведения о дне.</div>
+<div class="block">Игнорирует ответ сервиса, если пользователь уже сменил дату.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#start(javafx.stage.Stage)" class="member-name-link">start</a><wbr>(javafx.stage.Stage&nbsp;stage)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Открывает хранилище и показывает записи на сегодня.</div>
+<div class="block">Открывает календарь на сегодняшней дате.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private javafx.scene.layout.VBox</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#table()" class="member-name-link">table</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Задаёт заголовки и способ оформления строки списка.</div>
+<div class="block">Выводит номер за день и постоянный ID отдельно.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#writeError(java.lang.Exception)" class="member-name-link">writeError</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&nbsp;error)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Регистрирует ошибку записи без вывода текста заметки.</div>
+<div class="block">Сообщает об ошибке записи и сохраняет её в журнале.</div>
 </div>
 </div>
 </div>
@@ -317,7 +314,6 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="&lt;init&gt;()">
 <h3>CalendarApp</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">CalendarApp</span>()</div>
-<div class="block">Создаёт элементы окна в потоке JavaFX.</div>
 </section>
 </li>
 </ul>
@@ -332,12 +328,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="start(javafx.stage.Stage)">
 <h3>start</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">start</span><wbr><span class="parameters">(javafx.stage.Stage&nbsp;stage)</span></div>
-<div class="block">Открывает хранилище и показывает записи на сегодня.</div>
+<div class="block">Открывает календарь на сегодняшней дате.</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code>start</code>&nbsp;in class&nbsp;<code>javafx.application.Application</code></dd>
-<dt>Parameters:</dt>
-<dd><code>stage</code> - главное окно приложения</dd>
 </dl>
 </section>
 </li>
@@ -345,100 +339,70 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="openStore(javafx.scene.layout.VBox)">
 <h3>openStore</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">openStore</span><wbr><span class="parameters">(javafx.scene.layout.VBox&nbsp;root)</span></div>
-<div class="block">При повреждении файла запрещает запись поверх старых данных.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>root</code> - контейнер элементов окна</dd>
-</dl>
+<div class="block">При ошибке чтения блокирует запись поверх повреждённого файла.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="header()">
 <h3>header</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">javafx.scene.layout.HBox</span>&nbsp;<span class="element-name">header</span>()</div>
-<div class="block">Связывает кнопки перехода с календарём.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd>строка с датой и навигацией</dd>
-</dl>
+<div class="block">Переключает дату стрелками или через календарь.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="editor()">
 <h3>editor</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">javafx.scene.layout.HBox</span>&nbsp;<span class="element-name">editor</span>()</div>
-<div class="block">Настраивает добавление кнопкой и клавишей Enter.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd>поле текста и кнопка добавления</dd>
-</dl>
+<div class="block">Добавляет запись по нажатию Enter или кнопки.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="table()">
 <h3>table</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">javafx.scene.layout.VBox</span>&nbsp;<span class="element-name">table</span>()</div>
-<div class="block">Задаёт заголовки и способ оформления строки списка.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd>список заметок с заголовками</dd>
-</dl>
+<div class="block">Выводит номер за день и постоянный ID отдельно.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="actions()">
 <h3>actions</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">javafx.scene.layout.HBox</span>&nbsp;<span class="element-name">actions</span>()</div>
-<div class="block">Разделяет удаление записи и очистку дня.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd>панель операций</dd>
-</dl>
+<div class="block">Разделяет удаление одной строки и очистку дня.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="showDay()">
 <h3>showDay</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">showDay</span>()</div>
-<div class="block">Показывает записи сразу, затем обновляет сведения о дне.</div>
+<div class="block">Игнорирует ответ сервиса, если пользователь уже сменил дату.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="refresh()">
 <h3>refresh</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">refresh</span>()</div>
-<div class="block">Сбрасывает выбор и заново нумерует список текущего дня.</div>
+<div class="block">После удаления пересчитывает номера строк.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="addNote()">
 <h3>addNote</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">addNote</span>()</div>
-<div class="block">Сохраняет текст. При отказе записи оставляет ввод для исправления.</div>
+<div class="block">Очищает поле только после сохранения.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="remove(boolean)">
 <h3>remove</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">remove</span><wbr><span class="parameters">(boolean&nbsp;all)</span></div>
-<div class="block">Проверяет выбор и выполняет подтверждённое удаление.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>all</code> - true для очистки всего дня</dd>
-</dl>
+<div class="block">При all=true запрашивает очистку всего дня.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="confirm(java.lang.String)">
 <h3>confirm</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">confirm</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;target)</span></div>
-<div class="block">Запрашивает согласие пользователя перед изменением файла.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>target</code> - описание удаляемых данных</dd>
-<dt>Returns:</dt>
-<dd>true при явном подтверждении</dd>
-</dl>
+<div class="block">Закрытие диалога без ответа равносильно отмене.</div>
 </section>
 </li>
 <li>
@@ -446,23 +410,14 @@ loadScripts(document, 'script');</script>
 <h3>applyRemoval</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">applyRemoval</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="Note.html" title="class in ru.notes">Note</a>&nbsp;note)</span></div>
-<div class="block">Передаёт выбранную операцию хранилищу и обновляет список.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>date</code> - открытый день</dd>
-<dd><code>note</code> - запись для удаления или null для очистки</dd>
-</dl>
+<div class="block">При note == null удаляет все записи за выбранную дату.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="writeError(java.lang.Exception)">
 <h3>writeError</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">writeError</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&nbsp;error)</span></div>
-<div class="block">Регистрирует ошибку записи без вывода текста заметки.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>error</code> - ошибка файловой системы</dd>
-</dl>
+<div class="block">Сообщает об ошибке записи и сохраняет её в журнале.</div>
 </section>
 </li>
 <li>
@@ -470,12 +425,7 @@ loadScripts(document, 'script');</script>
 <h3>feedback</h3>
 <div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">feedback</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text,
  boolean&nbsp;error)</span></div>
-<div class="block">Выводит результат операции под списком.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>text</code> - сообщение</dd>
-<dd><code>error</code> - признак ошибки ввода или записи</dd>
-</dl>
+<div class="block">Выделяет ошибки под списком красным цветом.</div>
 </section>
 </li>
 </ul>

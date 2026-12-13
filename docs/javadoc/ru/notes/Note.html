@@ -75,16 +75,9 @@ loadScripts(document, 'script');</script>
 </div>
 </div>
 <section class="class-description" id="class-description">
-<dl class="notes">
-<dt>Record Components:</dt>
-<dd><code><span id="param-id">id</span></code> - постоянный номер в файле</dd>
-<dd><code><span id="param-date">date</span></code> - день, выбранный пользователем</dd>
-<dd><code><span id="param-text">text</span></code> - содержание заметки</dd>
-</dl>
 <hr>
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">Note</span>(long&nbsp;id, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
-<div class="block">Заметка без привязки к позиции в списке.</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -100,17 +93,17 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color"><code>private final <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a></code></div>
 <div class="col-second even-row-color"><code><a href="#date" class="member-name-link">date</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The field for the <a href="#param-date"><code>date</code></a> record component.</div>
+<div class="block">The field for the <code>date</code> record component.</div>
 </div>
 <div class="col-first odd-row-color"><code>private final long</code></div>
 <div class="col-second odd-row-color"><code><a href="#id" class="member-name-link">id</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The field for the <a href="#param-id"><code>id</code></a> record component.</div>
+<div class="block">The field for the <code>id</code> record component.</div>
 </div>
 <div class="col-first even-row-color"><code>private final <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#text" class="member-name-link">text</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The field for the <a href="#param-text"><code>text</code></a> record component.</div>
+<div class="block">The field for the <code>text</code> record component.</div>
 </div>
 </div>
 </section>
@@ -127,7 +120,7 @@ loadScripts(document, 'script');</script>
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Проверяет данные, поступившие из формы или из файла.</div>
+<div class="block">Принимает только непустую строку длиной до 250 символов.</div>
 </div>
 </div>
 </section>
@@ -146,7 +139,7 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#date()" class="member-name-link">date</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <a href="#param-date"><code>date</code></a> record component.</div>
+<div class="block">Returns the value of the <code>date</code> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#equals(java.lang.Object)" class="member-name-link">equals</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;o)</code></div>
@@ -161,22 +154,22 @@ loadScripts(document, 'script');</script>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>long</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#id()" class="member-name-link">id</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <a href="#param-id"><code>id</code></a> record component.</div>
+<div class="block">Returns the value of the <code>id</code> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="Note.html" title="class in ru.notes">Note</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#parse(java.lang.String)" class="member-name-link">parse</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;line)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Восстанавливает заметку из трёх полей.</div>
+<div class="block">Делит строку по первым двум табуляциям, сохраняя остальные в тексте.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#text()" class="member-name-link">text</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <a href="#param-text"><code>text</code></a> record component.</div>
+<div class="block">Returns the value of the <code>text</code> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toLine()" class="member-name-link">toLine</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Формирует строку с разделителями табуляции.</div>
+<div class="block">Записывает ID, дату и текст через табуляцию.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toString()" class="member-name-link">toString</a>()</code></div>
@@ -204,21 +197,21 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="id">
 <h3>id</h3>
 <div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">id</span></div>
-<div class="block">The field for the <a href="#param-id"><code>id</code></a> record component.</div>
+<div class="block">The field for the <code>id</code> record component.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="date">
 <h3>date</h3>
 <div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a></span>&nbsp;<span class="element-name">date</span></div>
-<div class="block">The field for the <a href="#param-date"><code>date</code></a> record component.</div>
+<div class="block">The field for the <code>date</code> record component.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="text">
 <h3>text</h3>
 <div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">text</span></div>
-<div class="block">The field for the <a href="#param-text"><code>text</code></a> record component.</div>
+<div class="block">The field for the <code>text</code> record component.</div>
 </section>
 </li>
 </ul>
@@ -235,15 +228,7 @@ loadScripts(document, 'script');</script>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Note</span><wbr><span class="parameters">(long&nbsp;id,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;date,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text)</span></div>
-<div class="block">Проверяет данные, поступившие из формы или из файла.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>id</code> - положительный идентификатор</dd>
-<dd><code>date</code> - дата заметки</dd>
-<dd><code>text</code> - текст длиной до 250 символов</dd>
-<dt>Throws:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class or interface in java.lang" class="external-link">IllegalArgumentException</a></code> - при недопустимых данных</dd>
-</dl>
+<div class="block">Принимает только непустую строку длиной до 250 символов.</div>
 </section>
 </li>
 </ul>
@@ -258,24 +243,14 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="toLine()">
 <h3>toLine</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">toLine</span>()</div>
-<div class="block">Формирует строку с разделителями табуляции.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd>запись для файла</dd>
-</dl>
+<div class="block">Записывает ID, дату и текст через табуляцию.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="parse(java.lang.String)">
 <h3>parse</h3>
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="Note.html" title="class in ru.notes">Note</a></span>&nbsp;<span class="element-name">parse</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;line)</span></div>
-<div class="block">Восстанавливает заметку из трёх полей.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>line</code> - строка файла</dd>
-<dt>Returns:</dt>
-<dd>прочитанная заметка</dd>
-</dl>
+<div class="block">Делит строку по первым двум табуляциям, сохраняя остальные в тексте.</div>
 </section>
 </li>
 <li>
@@ -323,10 +298,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="id()">
 <h3>id</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">id</span>()</div>
-<div class="block">Returns the value of the <a href="#param-id"><code>id</code></a> record component.</div>
+<div class="block">Returns the value of the <code>id</code> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <a href="#param-id"><code>id</code></a> record component</dd>
+<dd>the value of the <code>id</code> record component</dd>
 </dl>
 </section>
 </li>
@@ -334,10 +309,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="date()">
 <h3>date</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a></span>&nbsp;<span class="element-name">date</span>()</div>
-<div class="block">Returns the value of the <a href="#param-date"><code>date</code></a> record component.</div>
+<div class="block">Returns the value of the <code>date</code> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <a href="#param-date"><code>date</code></a> record component</dd>
+<dd>the value of the <code>date</code> record component</dd>
 </dl>
 </section>
 </li>
@@ -345,10 +320,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="text()">
 <h3>text</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">text</span>()</div>
-<div class="block">Returns the value of the <a href="#param-text"><code>text</code></a> record component.</div>
+<div class="block">Returns the value of the <code>text</code> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <a href="#param-text"><code>text</code></a> record component</dd>
+<dd>the value of the <code>text</code> record component</dd>
 </dl>
 </section>
 </li>
