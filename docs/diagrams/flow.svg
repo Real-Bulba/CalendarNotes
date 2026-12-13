@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1500" viewBox="0 0 1100 1500"><rect width="1100" height="1500" fill="white"/>
+ <defs><marker id="arrow" refX="10" refY="5" markerWidth="12" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 11 10"><path d="M0 0 L10 5 0 10Z" fill="#121212"/></marker>
+ <marker id="open" refX="19" refY="8" markerWidth="21" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 21 16"><path d="M1 1 L19 8 1 15" fill="none" stroke="#111" stroke-width="2.4"/></marker>
+ <marker id="tri" refX="20" refY="12" markerWidth="23" markerHeight="25" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 22 24"><path d="M1 2 L20 12 1 22Z" fill="white" stroke="#111" stroke-width="2"/></marker></defs>
+<rect x="310.0" y="9.0" width="220" height="62" rx="31.0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="420" y="48.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Начало</text>
+<polyline points="420,71 420,106" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="235.0,106.0 632.0,106.0 605.0,178.0 208.0,178.0 235.0,106.0" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="150.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Прочитать файл заметок</text>
+<polyline points="420,178 420,215" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="198.5,278 420,215.0 641.5,278 420,341.0 198.5,278" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="286.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Данные доступны?</text>
+<polyline points="641.5,278 743.5,278" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="690" y="262.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Нет</text>
+<polyline points="757.0,235.0 1066.0,235.0 1039.0,321.0 730.0,321.0 757.0,235.0" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="898" y="272.02" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Сообщить об ошибке</text>
+<text x="898" y="301.65999999999997" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">чтения файла</text>
+<polyline points="898,321 898,370" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="788.0" y="370.0" width="220" height="62" rx="31.0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="898" y="409.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Конец</text>
+<text x="446" y="373.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Да</text>
+<polyline points="420,341 420,396" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="180.0" y="396.0" width="480" height="84" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="420" y="432.02" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Отобрать записи по дате,</text>
+<text x="420" y="461.65999999999997" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">запустить запрос isDayOff</text>
+<polyline points="420,480 420,514" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="176.0,514.0 691.0,514.0 664.0,596.0 149.0,596.0 176.0,514.0" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="549.02" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Показать список. Обновить</text>
+<text x="420" y="578.6600000000001" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">статус при получении ответа</text>
+<polyline points="420,596 420,665" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<ellipse cx="128" cy="630" rx="25" ry="25" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="128" y="638.16" font-weight="700" text-anchor="middle" font-size="24" font-family="Liberation Sans" fill="black">А</text>
+<polyline points="153,630 420,630" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="237.0,665.0 630.0,665.0 603.0,737.0 210.0,737.0 237.0,665.0" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="709.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Действие пользователя</text>
+<polyline points="420,737 420,769" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="205.0,828 420,769.0 635.0,828 420,887.0 205.0,828" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="836.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Закрыть окно?</text>
+<polyline points="635,828 779,828" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="691" y="814.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Да</text>
+<rect x="779.0" y="797.0" width="222" height="62" rx="31.0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="890" y="836.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Конец</text>
+<text x="448" y="917.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Нет</text>
+<polyline points="420,887 420,937" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="205.0,996 420,937.0 635.0,996 420,1055.0 205.0,996" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="1004.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Смена даты?</text>
+<polyline points="205,996 47,996 47,438 180,438" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="145" y="981.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Да</text>
+<text x="450" y="1084.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Нет</text>
+<polyline points="420,1055 420,1100" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="185.0" y="1100.0" width="470" height="80" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="420" y="1134.02" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Проверить ввод или выбор,</text>
+<text x="420" y="1163.6599999999999" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">подтвердить удаление</text>
+<polyline points="420,1180 420,1218" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="170.0,1280 420,1218.0 670.0,1280 420,1342.0 170.0,1280" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="1288.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Действие допустимо?</text>
+<polyline points="670,1280 739,1280" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="704" y="1265.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Нет</text>
+<polyline points="752.5,1237.0 1084.5,1237.0 1057.5,1323.0 725.5,1323.0 752.5,1237.0" fill="white" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="905" y="1274.02" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Отмена или вывод</text>
+<text x="905" y="1303.6599999999999" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">сообщения об ошибке</text>
+<polyline points="905,1323 905,1360" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<ellipse cx="905" cy="1385" rx="25" ry="25" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="905" y="1393.16" font-weight="700" text-anchor="middle" font-size="24" font-family="Liberation Sans" fill="black">А</text>
+<text x="447" y="1372.84" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Да</text>
+<polyline points="420,1342 420,1387" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="172.5" y="1387.0" width="495" height="94" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="420" y="1428.02" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">Сохранить, обновить список</text>
+<text x="420" y="1457.6599999999999" font-weight="400" text-anchor="middle" font-size="26" font-family="Liberation Sans" fill="black">или вывести ошибку записи</text>
+<polyline points="667.5,1434 731,1434" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<ellipse cx="756" cy="1434" rx="25" ry="25" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="756" y="1442.16" font-weight="700" text-anchor="middle" font-size="24" font-family="Liberation Sans" fill="black">А</text>
+</svg>

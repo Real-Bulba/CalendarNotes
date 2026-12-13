@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ru.notes","l":"CalendarApp"},{"p":"ru.notes","l":"HolidayService"},{"p":"ru.notes","l":"HolidayServiceTest"},{"p":"ru.notes","l":"Main"},{"p":"ru.notes","l":"Note"},{"p":"ru.notes","l":"NoteCell"},{"p":"ru.notes","l":"NoteStore"},{"p":"ru.notes","l":"NoteStoreTest"}];updateSearchResults();

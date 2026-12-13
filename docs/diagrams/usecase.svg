@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="770" viewBox="0 0 1150 770"><rect width="1150" height="770" fill="white"/>
+ <defs><marker id="arrow" refX="10" refY="5" markerWidth="12" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 11 10"><path d="M0 0 L10 5 0 10Z" fill="#121212"/></marker>
+ <marker id="open" refX="19" refY="8" markerWidth="21" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 21 16"><path d="M1 1 L19 8 1 15" fill="none" stroke="#111" stroke-width="2.4"/></marker>
+ <marker id="tri" refX="20" refY="12" markerWidth="23" markerHeight="25" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 22 24"><path d="M1 2 L20 12 1 22Z" fill="white" stroke="#111" stroke-width="2"/></marker></defs>
+<rect x="199" y="12" width="792" height="741" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="595" y="58.86" font-weight="700" text-anchor="middle" font-size="29" font-family="Liberation Sans" fill="black">Заметки и календарь</text>
+<ellipse cx="94" cy="314" rx="23" ry="23" stroke="#111" fill="white" stroke-width="2.5"/>
+<polyline points="94,337 94,398 60,441" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="94,398 128,441" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="48,362 140,362" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="94" y="481.16" font-weight="700" text-anchor="middle" font-size="24" font-family="Liberation Sans" fill="black">Пользователь</text>
+<ellipse cx="1076" cy="93" rx="23" ry="23" stroke="#111" fill="white" stroke-width="2.5"/>
+<polyline points="1076,116 1076,177 1042,220" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="1076,177 1110,220" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="1030,141 1122,141" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1076" y="260.16" font-weight="700" text-anchor="middle" font-size="24" font-family="Liberation Sans" fill="black">isDayOff</text>
+<polyline points="140,362 187,289 187,157 365,157" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="365" cy="157" rx="154" ry="65" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="365" y="151.25" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">Просмотреть</text>
+<text x="365" y="179.75" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">заметки за дату</text>
+<polyline points="140,362 365,335" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="365" cy="335" rx="154" ry="65" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="365" y="329.25" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">Добавить</text>
+<text x="365" y="357.75" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">заметку</text>
+<polyline points="140,362 365,506" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="365" cy="506" rx="154" ry="65" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="365" y="500.25" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">Удалить выбранную</text>
+<text x="365" y="528.75" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">заметку</text>
+<polyline points="140,362 187,432 187,669 365,669" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="365" cy="669" rx="154" ry="65" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="365" y="663.25" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">Очистить</text>
+<text x="365" y="691.75" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">день</text>
+<ellipse cx="832" cy="157" rx="143" ry="66" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="832" y="151.25" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">Получить</text>
+<text x="832" y="179.75" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">статус дня РФ</text>
+<ellipse cx="832" cy="585" rx="143" ry="66" stroke="#111" fill="white" stroke-width="2.5"/>
+<text x="832" y="579.25" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">Запросить</text>
+<text x="832" y="607.75" font-weight="400" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">подтверждение</text>
+<polyline points="519,157 689,157" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="11,8" marker-end="url(#open)"/>
+<text x="604" y="143.82" font-weight="400" text-anchor="middle" font-size="23" font-family="Liberation Sans" fill="black">«include»</text>
+<polyline points="975,157 1030,141" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="515,521 697,563" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="11,8" marker-end="url(#open)"/>
+<text x="608" y="518.82" font-weight="400" text-anchor="middle" font-size="23" font-family="Liberation Sans" fill="black">«include»</text>
+<polyline points="515,654 697,607" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="11,8" marker-end="url(#open)"/>
+<text x="611" y="680.82" font-weight="400" text-anchor="middle" font-size="23" font-family="Liberation Sans" fill="black">«include»</text>
+</svg>

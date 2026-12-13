@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="1138" viewBox="0 0 1090 1138"><rect width="1090" height="1138" fill="white"/>
+ <defs><marker id="arrow" refX="10" refY="5" markerWidth="12" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 11 10"><path d="M0 0 L10 5 0 10Z" fill="#121212"/></marker>
+ <marker id="open" refX="19" refY="8" markerWidth="21" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 21 16"><path d="M1 1 L19 8 1 15" fill="none" stroke="#111" stroke-width="2.4"/></marker>
+ <marker id="tri" refX="20" refY="12" markerWidth="23" markerHeight="25" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 22 24"><path d="M1 2 L20 12 1 22Z" fill="white" stroke="#111" stroke-width="2"/></marker></defs>
+<rect x="30" y="18" width="390" height="105" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="30" y="18" width="390" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="225.0" y="53.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">Main</text>
+<text x="43" y="104.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ main(args : String[]) : void</text>
+<rect x="665" y="43" width="380" height="54" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="665" y="43" width="380" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="855.0" y="78.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">Application (JavaFX)</text>
+<rect x="548" y="192" width="530" height="401" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="548" y="192" width="530" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="813.0" y="227.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">CalendarApp</text>
+<text x="561" y="278.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− picker : DatePicker</text>
+<text x="561" y="313.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− list : ListView&lt;Note&gt;</text>
+<text x="561" y="348.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− store : NoteStore</text>
+<text x="561" y="383.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− service : HolidayService</text>
+<polyline points="548,402 1078,402" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="561" y="434.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ start(stage : Stage) : void</text>
+<text x="561" y="469.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− showDay() : void</text>
+<text x="561" y="504.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− refresh() : void</text>
+<text x="561" y="539.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− addNote() : void</text>
+<text x="561" y="574.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− remove(all : boolean) : void</text>
+<rect x="12" y="191" width="463" height="261" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="12" y="191" width="463" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="243.5" y="226.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">HolidayService</text>
+<text x="25" y="277.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− client : HttpClient</text>
+<polyline points="12,296 475,296" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="25" y="328.16" font-weight="400" text-anchor="start" font-size="22" font-family="Liberation Sans" fill="black">+ request(date) : CompletableFuture&lt;String&gt;</text>
+<text x="25" y="363.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">~ describe(date, code) : String</text>
+<text x="25" y="398.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">~ holidayName(date) : String</text>
+<text x="25" y="433.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">~ offline(date) : String</text>
+<rect x="12" y="553" width="463" height="366" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="12" y="553" width="463" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="243.5" y="588.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">NoteStore</text>
+<text x="25" y="639.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− file : Path</text>
+<text x="25" y="674.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− notes : List&lt;Note&gt;</text>
+<text x="25" y="709.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− lastId : long</text>
+<polyline points="12,728 475,728" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="25" y="760.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ forDay(date) : List&lt;Note&gt;</text>
+<text x="25" y="795.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ add(date, text) : Note</text>
+<text x="25" y="830.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ delete(date, id) : void</text>
+<text x="25" y="865.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ clearDay(date) : void</text>
+<text x="25" y="900.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− save(next, counter) : void</text>
+<rect x="586" y="783" width="465" height="261" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="586" y="783" width="465" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="818.5" y="818.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">«record» Note</text>
+<text x="599" y="869.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− id : long</text>
+<text x="599" y="904.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− date : LocalDate</text>
+<text x="599" y="939.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">− text : String</text>
+<polyline points="586,958 1051,958" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="599" y="990.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ toLine() : String</text>
+<text x="599" y="1025.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black">+ parse(line : String) : Note</text>
+<rect x="610" y="642" width="417" height="105" rx="0" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="610" y="642" width="417" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="818.5" y="677.52" font-weight="700" text-anchor="middle" font-size="28" font-family="Liberation Sans" fill="black">NoteCell</text>
+<text x="623" y="728.16" font-weight="400" text-anchor="start" font-size="24" font-family="Liberation Sans" fill="black"># updateItem(note, empty) : void</text>
+<polyline points="420,69 523,69 523,151 697,151 697,192" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="11,8" marker-end="url(#open)"/>
+<polyline points="858,192 858,97" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#tri)"/>
+<polyline points="548,300 475,300" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#open)"/>
+<polyline points="548,514 508,514 508,609 475,609" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#open)"/>
+<polyline points="821,593 821,642" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="11,8" marker-end="url(#open)"/>
+<polyline points="819,747 819,783" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="11,8" marker-end="url(#open)"/>
+<polyline points="475,869 586,869" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#open)"/>
+<text x="539" y="853.16" font-weight="400" text-anchor="middle" font-size="24" font-family="Liberation Sans" fill="black">0..*</text>
+<text x="508" y="290.48" font-weight="400" text-anchor="middle" font-size="22" font-family="Liberation Sans" fill="black">1</text>
+<text x="494" y="593.48" font-weight="400" text-anchor="middle" font-size="22" font-family="Liberation Sans" fill="black">1</text>
+<rect x="648" y="1063" width="403" height="54" rx="0" fill="#f1f1f1" stroke="#111" stroke-width="2.5"/>
+<text x="849" y="1098.5" font-weight="700" text-anchor="middle" font-size="25" font-family="Liberation Sans" fill="black">ListCell&lt;Note&gt; (JavaFX)</text>
+<polyline points="1027,690 1071,690 1071,1090 1051,1090" fill="none" stroke="#161616" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#tri)"/>
+</svg>
